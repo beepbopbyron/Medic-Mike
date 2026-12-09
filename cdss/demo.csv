@@ -1,0 +1,14 @@
+﻿Patient,Intervention,Pred_Proba
+PT 1,Hemorrhage Control,0.2
+PT 2,Hemorrhage Control,0.08
+PT 3,Hemorrhage Control,0.05
+PT 4,Hemorrhage Control,0.02
+PT 5,Airway Management,0.3
+PT 5,Cardiovascular,0.0045
+PT 5,Blood Transfusion,0.007
+PT 6,Hemorrhage Control,0.1
+PT 6,Blood Transfusion,0.02
+PT 6,Airway Management,0.02
+PT 7,Cardiovascular,0.003
+PT 7,Hemorrhage Control,0.04
+PT 7,Airway Management,0.05

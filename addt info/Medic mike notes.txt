@@ -1,0 +1,13 @@
+Medic mike notes
+For loop to increase alerts based on progressive predicted probability.
+
+Progressive vibration alert?
+
+Keter alerts off after time frame.
+
+banner alerts and alerts that take up space, create them at random times throughout the runtime of the project.
+ 
+box that appears in foreground for alert
+
+Multiple alerts simultaneously
+Alert based on probability similar to cardiac monitor, red noise and alert for immediate intervention, yellow for monitor, blue for maybe, none for none.

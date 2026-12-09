@@ -1,0 +1,34 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "medic_mike: prepare Android demo assets",
+      "type": "process",
+      "command": "powershell.exe",
+      "args": [
+        "-NoProfile",
+        "-ExecutionPolicy",
+        "Bypass",
+        "-File",
+        "${workspaceFolder}/tool/prepare_android_demo.ps1"
+      ],
+      "problemMatcher": []
+    },
+    {
+      "label": "medic_mike: get Flutter packages",
+      "type": "process",
+      "command": "flutter",
+      "args": ["pub", "get"],
+      "problemMatcher": []
+    },
+    {
+      "label": "medic_mike: prepare Android launch",
+      "dependsOn": [
+        "medic_mike: prepare Android demo assets",
+        "medic_mike: get Flutter packages"
+      ],
+      "dependsOrder": "sequence",
+      "problemMatcher": []
+    }
+  ]
+}
